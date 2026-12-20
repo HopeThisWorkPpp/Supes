@@ -1,0 +1,34 @@
+[+] Aimbot | Aimbot, Hold Key Or Always On, 12 Aim Keys, Camera Or Mouse Aim, Aim Part (Head, Torso, Root, Closest Part, Random), Smoothness, Height Offset, Only With A Weapon Out, Sticky Target, Switch Delay
+[+] Prediction | Prediction, Prediction Amount, Ignore Vertical Velocity
+[+] FOV | Use FOV, FOV Radius, Show Circle, Circle Color, Filled, Thickness, Rainbow
+[+] Targets | Players, Police, Gang, Bosses, Debtors, Buyers, Keepers, Supes, NPCs, Pedestrians, Priority (Crosshair, Distance, Lowest Health, Highest Bounty), Max Distance, Visible Check, Skip Downed, Skip Friends, Skip Cops, Skip PvP-Off, Ignore Players
+[+] Target Info | Highlight Target, Target Color, Line To Target, Current Target
+[+] Triggerbot | Triggerbot, Shot Delay, Only While Aiming, Only With A Weapon Out
+[$] Premium | Silent Aim, Magic Bullets, Hit Chance, Min Ray Length, Silent Aim FOV
+[+] Hitbox Expander | Hitbox Expander, Size, Head Or Root, Transparency, Color, Pick Targets
+[+] Gun | Auto Reload, Rapid Fire, Fire Rate, Auto Shoot Aimbot Target, Shoot Rate, Reload Now
+[+] Melee | Melee Aura, Range, Face Target, Swing Rate, Pick Targets
+[+] Effects | Hide Tracers, Hide Bullet Holes, Hide Impacts, Hide Scope Overlay
+[+] Auto Rob | Rob ATMs, Rob Cash Registers, Rob Everything Else, Teleport To Target, Delay, Skip Robbed Spots, Max Range, Pick Up Cash After, Go Back When Idle
+[+] Safety | Wait If Police Nearby, Police Radius, Wait If Players Nearby, Player Radius, Max Notoriety, Min Health
+[+] Pickups | Auto Cash, Loot Bags, Items, Dropped Weapons, Heist Bags, Teleport To Pickups, Range, Delay
+[+] Airdrops | Auto Airdrops, Auto Serum Cases, Check Every, Go Back After, Open Attempts
+[+] Selling | Auto Sell When Bag Is Full, Fence, Pawn, Scrapyard, Ironworks, Bag %, Sell Now
+[+] Street | Auto Pickpocket, Range, Auto Talk To NPCs
+[$] Premium | Server Hop Rob Farm, Auto Heist Vault, Police Evader
+[+] Heist | Fill Bag To %, Sell When Full, Gold Carts First, Grab Delay, Teleport To Vault, Grab Nearest Cart, Disable Lasers, Hide Lasers, Disable Cameras, Alarm Teleports, Bag Tracker
+[+] Prompts | Instant Prompts, Longer Range, Through Walls, Auto Use Nearby + 14 Prompt Types (Rob, Open, Take Out, Pry Open, Refuel, Buy, Drive...)
+[+] Movement | Walk Speed, CFrame Speed, Stamina Scale, Always Sprint, Jump Power, Infinite Jump, Low Gravity, Fly, Fly Speed
+[+] Body | Noclip, Anti Ragdoll, No Fall Damage, No Stun, Anti Void, Walk On Water, Freeze, Spinbot, Click Teleport
+[+] Police | Notoriety, Police Nearby, Wanted Alerts, Police Alerts, Escape (Sky, Far Away, Waypoint), Detectable Off, Block Telemetry, Hide Wanted
+[+] Vehicles | Car Speed Boost, Top Speed Cap, Nitro, Instant Brake, Car Fly, Keep Upright, Get In Nearest Car, Flip, Stop, Gas Pump, Showroom
+[+] ESP | 28 Categories, Each With Color And Tracers: Players, Police, Gang, Bosses, Debtors, Buyers, Keepers, Supes, NPCs, Pedestrians, ATMs, Registers, Robbables, Cash, Loot Bags, Items, Weapons, Airdrops, Serum Cases, Vault Carts, Vault Doors, Cameras, Heist Bags, Vehicles, Shops, Properties, Tram, Pry Spots, Fuel
+[+] ESP Settings | Highlight, Box Or Text, Names, Distance, Health, Level, Bounty, Max Distance, Text Size, Fill, Rainbow, Tracer Origin, Tracer Thickness
+[+] Visuals | Fullbright, No Fog, No Shadows, No Atmosphere, No Blur, Time Of Day, Custom Ambient, FOV, Max Zoom, Unlock Shift Lock, Camera Through Walls
+[+] Performance | Disable 3D Rendering, FPS Cap, Low Graphics, Remove Ragdolls, Hide Pedestrians, Hide Traffic, Remove Effects, Hide 7 Map Details
+[+] Teleports | All 30 Shops, 9 Places, 12 Nearest (ATM, Register, Car, Airdrop, Serum Case...), 10 Waypoints
+[+] Players | Teleport, Spectate, Follow, Aim Priority, Copy Name, Top 5 Bounties, Teleport To Top Bounty
+[+] Server | Rejoin, Server Hop, Smallest Server, Join Job Id, Anti AFK, Auto Rejoin, Timed Hop, Staff Detector, Staff Action
+[+] Alerts | Airdrops, Serum Cases, High Bounty Joins, Low Health, Payday, Sound
+[+] Discord Webhook | Session Report, Airdrops, Wanted, Staff, Ping Me, Send Test
+[+] Interface | Hide 22 Game Screens, Custom Crosshair | Keybinds | 25 Keybinds
